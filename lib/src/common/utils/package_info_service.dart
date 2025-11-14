@@ -1,0 +1,10 @@
+import 'package:package_info_plus/package_info_plus.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
+part 'package_info_service.g.dart';
+
+@Riverpod(keepAlive: true)
+Future<PackageInfo> getPackageInfo(GetPackageInfoRef ref) async {
+  final PackageInfo packageInfo = await PackageInfo.fromPlatform();
+
+  return packageInfo;
+}

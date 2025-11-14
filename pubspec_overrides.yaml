@@ -1,0 +1,10 @@
+# melos_managed_dependency_overrides: blackstone_pos_api,clover_sdk,clover_sdk_android,clover_sdk_platform_interface
+dependency_overrides:
+  blackstone_pos_api:
+    path: ..\\..\\packages\\blackstone_pos_api
+  clover_sdk:
+    path: ..\\..\\packages\\clover_sdk\\packages\\clover_sdk
+  clover_sdk_android:
+    path: ..\\..\\packages\\clover_sdk\\packages\\clover_sdk_android
+  clover_sdk_platform_interface:
+    path: ..\\..\\packages\\clover_sdk\\packages\\clover_sdk_platform_interface
